@@ -109,6 +109,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 
 ## Tools
 
+- [ADSB.lol Live Aircraft MCP](https://github.com/theluckystrike/adsblol-live-aircraft-adsb-mcp) - Zero-key MCP server for querying live global ADS-B aircraft telemetry and transponder feeds.
 - [Alpha](https://github.com/farjump/raspberry-pi) - Remotely load, debug and test bare-metal programs using GDB with this system-level GDB server.
 - [ApplePi Baker](https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/) - macOS application to easily install/backup/restore images onto an SD card.
 - [Armbian Imager](https://imager.armbian.com) - An open-source imaging tool that makes installing Armbian OS effortless.
