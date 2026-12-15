@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> I have decided to stop and archive this repository. You can read more on what drove that decision [on my blog](https://blog.thibmaek.com/ending-awesome-raspberry-pi/).
+> 
+> 💌 Thank you to everyone that contributed over the years.
+
 # Awesome Raspberry Pi
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
